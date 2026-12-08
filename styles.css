@@ -814,7 +814,7 @@ h1 .serif-word{color:#a2cfff}
 }
 .voices-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: 18px;
 }
@@ -841,6 +841,10 @@ h1 .serif-word{color:#a2cfff}
 .voice-story-joe {
   --voice-accent: #a1dddc;
   background: #13354e;
+}
+.voice-story-tom {
+  --voice-accent: #c6ccff;
+  background: #283965;
 }
 .voice-topline {
   font-size: 13px;
